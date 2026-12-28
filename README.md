@@ -1,10 +1,11 @@
-- 👋 Hi, I’m @Chrisemeraldpaul
-- 👀 I’m interested in coding 
-- 🌱 I’m currently learning Python
-- 💞️ I’m looking to collaborate 
-- 📫 How to reach me my insta chrisemeraldpaul
+# 👋 Hi, I'm Chris Emerald Paul
 
-<!---
-Chrisemeraldpaul/Chrisemeraldpaul is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🎓 B.Tech Graduate in Electronics & Communication Engineering.
+- 💻 Interested in AI, Machine Learning, and Data Science.
+- 🌱 Currently learning Python, SQL, and Machine Learning.
+- 📊 Exploring data analytics with Power BI and Excel.
+- 🚀 Building projects and learning new technologies.
+- 🤝 Open to collaborations and learning opportunities.
+- 📫 Instagram: [@chrisemeraldpaul](https://www.instagram.com/chrisemeraldpaul/)
+
+**Always learning, building, and growing!** 🌱
